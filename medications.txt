@@ -1,0 +1,90 @@
+M001,101,Insulin,10 units,Daily
+M002,101,Metformin,500 mg,Twice Daily
+M003,101,Glipizide,5 mg,Daily
+M004,102,Lisinopril,10 mg,Daily
+M005,102,Amlodipine,5 mg,Daily
+M006,102,Losartan,50 mg,Daily
+M007,103,Salbutamol,2 puffs,As needed
+M008,103,Fluticasone,110 mcg,Daily
+M009,103,Montelukast,10 mg,Daily
+M010,104,Insulin,12 units,Daily
+M011,104,Metformin,850 mg,Daily
+M012,104,Empagliflozin,10 mg,Daily
+M013,105,Lisinopril,20 mg,Daily
+M014,105,Amlodipine,10 mg,Daily
+M015,105,Candesartan,16 mg,Daily
+M016,106,Salbutamol,2 puffs,As needed
+M017,106,Fluticasone,220 mcg,Daily
+M018,106,Budesonide,200 mcg,Daily
+M019,107,Ibuprofen,400 mg,As needed
+M020,107,Triptans,50 mg,As needed
+M021,107,Paracetamol,500 mg,As needed
+M022,108,Paracetamol,500 mg,As needed
+M023,108,Antiviral therapy,75 mg,Daily
+M024,108,Zinc supplements,25 mg,Daily
+M025,109,Lisinopril,10 mg,Daily
+M026,109,Hydrochlorothiazide,25 mg,Daily
+M027,109,Losartan,50 mg,Daily
+M028,110,Salbutamol,2 puffs,As needed
+M029,110,Fluticasone,110 mcg,Daily
+M030,110,Montelukast,10 mg,Daily
+M031,111,Insulin,10 units,Daily
+M032,111,Metformin,500 mg,Twice Daily
+M033,111,Pioglitazone,15 mg,Daily
+M034,112,Ibuprofen,200 mg,As needed
+M035,112,Topiramate,25 mg,Daily
+M036,112,Naproxen,250 mg,As needed
+M037,113,Insulin,12 units,Daily
+M038,113,Metformin,850 mg,Daily
+M039,113,Empagliflozin,10 mg,Daily
+M040,114,Paracetamol,500 mg,As needed
+M041,114,Antiviral therapy,75 mg,Daily
+M042,114,Cough syrup,10 ml,As needed
+M043,115,Amlodipine,5 mg,Daily
+M044,115,Lisinopril,10 mg,Daily
+M045,115,Hydrochlorothiazide,25 mg,Daily
+M046,116,Salbutamol,2 puffs,As needed
+M047,116,Fluticasone,110 mcg,Daily
+M048,116,Prednisone,10 mg,Daily
+M049,117,Ibuprofen,400 mg,As needed
+M050,117,Triptans,50 mg,As needed
+M051,117,Paracetamol,500 mg,As needed
+M052,118,Insulin,10 units,Daily
+M053,118,Metformin,500 mg,Twice Daily
+M054,118,Glipizide,5 mg,Daily
+M055,119,Lisinopril,20 mg,Daily
+M056,119,Amlodipine,10 mg,Daily
+M057,119,Candesartan,8 mg,Daily
+M058,120,Paracetamol,500 mg,As needed
+M059,120,Antiviral therapy,75 mg,Daily
+M060,120,Zinc supplements,25 mg,Daily
+M061,121,Ibuprofen,200 mg,As needed
+M062,121,Topiramate,25 mg,Daily
+M063,121,Naproxen,250 mg,As needed
+M064,122,Salbutamol,2 puffs,As needed
+M065,122,Fluticasone,110 mcg,Daily
+M066,122,Montelukast,10 mg,Daily
+M067,123,Insulin,10 units,Daily
+M068,123,Metformin,500 mg,Twice Daily
+M069,123,Pioglitazone,15 mg,Daily
+M070,124,Lisinopril,10 mg,Daily
+M071,124,Hydrochlorothiazide,25 mg,Daily
+M072,124,Amlodipine,5 mg,Daily
+M073,125,Ibuprofen,400 mg,As needed
+M074,125,Triptans,50 mg,As needed
+M075,125,Paracetamol,500 mg,As needed
+M076,126,Salbutamol,2 puffs,As needed
+M077,126,Budesonide,200 mcg,Daily
+M078,126,Montelukast,10 mg,Daily
+M079,127,Paracetamol,500 mg,As needed
+M080,127,Antiviral therapy,75 mg,Daily
+M081,127,Cough syrup,10 ml,As needed
+M082,128,Amlodipine,5 mg,Daily
+M083,128,Lisinopril,10 mg,Daily
+M084,128,Losartan,50 mg,Daily
+M085,129,Insulin,12 units,Daily
+M086,129,Metformin,850 mg,Daily
+M087,129,Empagliflozin,10 mg,Daily
+M088,130,Paracetamol,500 mg,As needed
+M089,130,Zinc supplements,25 mg,Daily
+M090,130,Antiviral therapy,75 mg,Daily

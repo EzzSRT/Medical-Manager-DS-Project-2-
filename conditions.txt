@@ -1,0 +1,5 @@
+Diabetes|Insulin therapy,Diet control,Exercise,Regular checkup,Eye exam|Metformin,Insulin,Glipizide,Empagliflozin,Pioglitazone
+Hypertension|Lifestyle changes,ACE inhibitors,BP monitoring,Stress management,Regular checkup|Lisinopril,Amlodipine,Losartan,Candesartan,Hydrochlorothiazide
+Asthma|Inhaled corticosteroids,Bronchodilators,Breathing exercises,Allergy management,Regular checkup|Salbutamol,Fluticasone,Montelukast,Prednisone,Budesonide
+Covid-19|Isolation,Supportive care,Hydration,Rest,Follow-up testing|Paracetamol,Antiviral therapy,Vitamin C,Zinc supplements,Cough syrup
+Migraine|Rest,Pain management,Stress relief,Hydration,Regular sleep|Ibuprofen,Triptans,Paracetamol,Topiramate,Naproxen
